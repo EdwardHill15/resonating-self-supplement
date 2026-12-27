@@ -1,5 +1,7 @@
 # The Resonating Self: Online Supplement
 
+DOI: [10.5281/zenodo.25685790](https://doi.org/10.5281/zenodo.25685790)
+
 Online supplement to the doctoral thesis *The Resonating Self* by Edward F. Hillenaar (ORCID [0000-0001-7369-1242](https://orcid.org/0000-0001-7369-1242)), on the Resonance Theory of Consciousness (RTC). References to chapters, sections and figures "of the book" are to that thesis.
 
 ## Contents
@@ -51,4 +53,6 @@ Texts and figures: Creative Commons Attribution 4.0 International (`LICENSE`). P
 
 ## Citation
 
-See `CITATION.cff`.
+Hillenaar, E. F. (2026). *The resonating self: Online supplement*. Zenodo. https://doi.org/10.5281/zenodo.25685790
+
+This DOI always leads to the latest version. Version 1.0.0 has a DOI of its own: https://doi.org/10.5281/zenodo.25685791. See also `CITATION.cff`.
