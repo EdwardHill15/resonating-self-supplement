@@ -5,6 +5,7 @@ type: dataset
 authors:
   - family-names: Hillenaar
     given-names: "Edward F."
+    orcid: "https://orcid.org/0000-0001-7369-1242"
 version: 1.0.0
 license: CC-BY-4.0
 abstract: "Online supplement to the doctoral thesis The Resonating Self: formalism and simulations, a reading of Gödel's theorems, sources of the analogy model, and the coding protocol of the analogy-metaphor diagnostic."

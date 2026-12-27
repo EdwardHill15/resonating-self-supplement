@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "other",
   "description": "<p>Online supplement to the doctoral thesis <em>The Resonating Self</em>, on the Resonance Theory of Consciousness (RTC). It contains the formalism and the simulations, a reading of Gödel's incompleteness theorems, the sources of the analogy model, and the coding protocol of the analogy-metaphor diagnostic. Texts and figures: CC BY 4.0. Programmes: MIT.</p>",
-  "creators": [{"name": "Hillenaar, Edward F."}],
+  "creators": [{"name": "Hillenaar, Edward F.", "orcid": "0000-0001-7369-1242"}],
   "license": "cc-by-4.0",
   "language": "eng",
   "keywords": ["consciousness", "Resonance Theory of Consciousness", "philosophy of mind", "coupled oscillators", "Kuramoto model", "neutral monism"]
