@@ -1,0 +1,18 @@
+=====
+k0 1.6 times of return [13.766 51.016 51.016 51.016 51.016 51.016] a at release [0.6987 0.6987 0.6987 0.6987]
+k0 2.2 times of return [15.426 29.744 29.744 29.744 29.744 29.744] a at release [0.7382 0.7382 0.7382 0.7382]
+k0 3.0 times of return [] a at release []
+map a->a [(0.6, np.float64(0.73814)), (0.7, np.float64(0.73816)), (0.8, np.float64(0.73816)), (0.9, np.float64(0.73816))]
+k  from .03  from .15
+1.4 9.629 9.629 5.507 r_inf 0.53
+1.5 7.01 7.01 3.724 r_inf 0.58
+2 3.159 3.159 1.528 r_inf 0.71
+3 1.524 1.524 0.711 r_inf 0.82
+5 0.75 0.75 0.344 r_inf 0.89
+7 0.498 0.498 0.227 r_inf 0.93
+10 0.331 0.331 0.15 r_inf 0.95
+r^2 [(1.5, np.float64(0.41), np.float64(0.04)), (2, np.float64(0.5), np.float64(0.11)), (3, np.float64(0.58), np.float64(0.25)), (5, np.float64(0.63), np.float64(0.44)), (10, np.float64(0.67), np.float64(0.67)), (20, np.float64(0.69), np.float64(0.82))]
+r [(1.5, np.float64(0.4), np.float64(0.26)), (2, np.float64(0.43), np.float64(0.34)), (3, np.float64(0.48), np.float64(0.47)), (5, np.float64(0.51), np.float64(0.62)), (10, np.float64(0.54), np.float64(0.78)), (20, np.float64(0.56), np.float64(0.88))]
+r^4 [(1.5, np.float64(0.0), np.float64(0.0)), (2, np.float64(0.0), np.float64(0.0)), (3, np.float64(0.0), np.float64(0.0)), (5, np.float64(0.74), np.float64(0.12)), (10, np.float64(0.78), np.float64(0.46)), (20, np.float64(0.8), np.float64(0.7))]
+sat [(1.5, np.float64(0.4), np.float64(0.38)), (2, np.float64(0.41), np.float64(0.47)), (3, np.float64(0.43), np.float64(0.58)), (5, np.float64(0.45), np.float64(0.71)), (10, np.float64(0.47), np.float64(0.84)), (20, np.float64(0.47), np.float64(0.91))]
+wave (np.float64(1.0), np.float64(0.9655172413793104)) unison (np.float64(1.0), np.float64(0.0)) random 0.9744520135523956 two halves (np.float64(1.0), np.float64(0.9655172413793104))

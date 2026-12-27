@@ -1,0 +1,12 @@
+share formed [0.   0.   0.02 0.08 0.27 0.67 0.91 0.99 1.   1.   1.  ]
+mean of formed [None, None, np.float64(0.68), np.float64(0.69), np.float64(0.72), np.float64(0.74), np.float64(0.78), np.float64(0.81), np.float64(0.83), np.float64(0.85), np.float64(0.86)]
+b 1.0 fold 1.0 least 0.0
+b 2.0 fold 0.8888888888888888 least 0.5
+b 5.0 fold 0.5555555555555556 least 0.6324555320336759
+r0 0.0 median [25.6 17.6 11.7  6.9  4.5  3.1  2.3] iqr [11.2  6.7  3.8  1.8  1.   0.7  0.5] nan 0
+r0 0.2 median [8.  5.6 3.6 2.1 1.3 0.9 0.6] iqr [2.2 1.3 0.6 0.3 0.1 0.1 0. ] nan 0
+0.6 power at 54 0.38 needed for .9 213
+0.65 power at 54 0.68 needed for .9 93
+0.7 power at 54 0.9 needed for .9 53
+0.8 power at 54 1.0 needed for .9 23
+crit 54 34.0 0.6296296296296297

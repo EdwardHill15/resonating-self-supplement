@@ -1,0 +1,20 @@
+[[555. 616. 700.]
+ [368. 411. 461.]
+ [273. 306. 348.]
+ [174. 189. 225.]
+ [126. 154. 186.]
+ [ 93. 106. 127.]
+ [ 66.  75.  89.]
+ [ 45.  53.  58.]]
+140 3 n 52 thick 195.0 182.0 207.0 form 38.0 hold 157.0
+140 4 n 50 thick 201.0 188.0 221.0 form 35.0 hold 165.0
+140 5 n 49 thick 203.0 182.0 227.0 form 34.0 hold 169.0
+140 6 n 49 thick 205.0 190.0 220.0 form 36.0 hold 169.0
+140 7 n 49 thick 205.0 189.0 221.0 form 36.0 hold 170.0
+60 3 n 36 thick 283.0 256.0 317.0 form 115.0 hold 168.0
+60 4 n 35 thick 281.0 260.0 311.0 form 101.0 hold 180.0
+60 5 n 34 thick 296.0 262.0 320.0 form 104.0 hold 192.0
+60 6 n 36 thick 283.0 256.0 306.0 form 99.0 hold 184.0
+60 7 n 35 thick 286.0 255.0 319.0 form 100.0 hold 185.0
+simulations/03_formation_and_succession/simulation.py:7: RuntimeWarning: invalid value encountered in log
+  return np.log(rc**2*(lam-b*r0**2)/(r0**2*(lam-b*rc**2)))/(2*lam)

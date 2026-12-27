@@ -1,0 +1,5 @@
+__pycache__/
+*.npz
+schematic_*.png
+Rplots.pdf
+a.out

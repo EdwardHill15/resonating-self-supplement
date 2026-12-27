@@ -1,0 +1,7 @@
+Iterating the percept map for the vision door...
+Mean state carried over between successive percepts: 0.75 (unrelated: 0.02)
+Percepts: 14, reconstructed mean thickness 121.7 ms (SD 55.1)
+Iterating the percept map for two persons...
+Same raven: person A differentiates 12 percepts, person B 18
+Done. Figures written: S01_extra_1_dynamics_in_tau.png, S01_extra_2_percepts.png,
+ S01_extra_3_inheritance.png, S01_percepts_and_clock_time.png

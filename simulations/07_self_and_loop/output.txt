@@ -1,0 +1,22 @@
+self: next 0.99, half a life 0.12, first-last 0.10 late next 0.994 young/old 10 apart 0.6 0.66
+percepts apart: mean 0.11 next turn 0.1
+inner weight 0 different percepts in the last 1500 turns 1499
+inner weight 1 different percepts in the last 1500 turns 1500
+inner weight 2 different percepts in the last 1500 turns 1497
+inner weight 4 different percepts in the last 1500 turns 1488
+inner weight 8 different percepts in the last 1500 turns 66
+inner weight 16 different percepts in the last 1500 turns 1
+supports [ 1.01  1.    0.56  0.26  0.23 -0.  ] [0.01 0.01 0.01 0.01 0.01 0.01]
+[[0.   0.95 0.22]
+ [0.1  0.95 0.48]
+ [0.2  0.95 0.71]
+ [0.3  0.96 0.84]
+ [0.4  0.96 0.95]
+ [0.5  0.97 1.  ]
+ [0.6  0.97 1.  ]
+ [0.7  0.98 1.  ]
+ [0.8  0.98 1.  ]
+ [0.9  0.98 1.  ]
+ [1.   0.98 1.  ]
+ [1.1  0.98 1.  ]
+ [1.2  0.99 1.  ]]
